@@ -1,1 +1,1 @@
-Welcome to the holmes wiki!
+[Usages](Usages)
